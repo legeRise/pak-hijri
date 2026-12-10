@@ -20,4 +20,6 @@ Only `source_name` is required for a draft source. Add a link when one is availa
 
 ## Current Source Records
 
-No verified month-start records have been added yet.
+Verified month-start records are maintained in the corresponding yearly archive under `data/`.
+
+- `data/1448.json`: Muharram through Rajab 1448 AH, with source links for each verified month.
