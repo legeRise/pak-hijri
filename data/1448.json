@@ -110,11 +110,24 @@
     {
       "month": 7,
       "month_name": "Rajab",
-      "gregorian_start_date": "",
-      "status": "pending",
-      "confidence": "unknown",
-      "sources": [],
-      "notes": ""
+      "gregorian_start_date": "2026-12-11",
+      "status": "verified",
+      "confidence": "high",
+      "sources": [
+        {
+          "source_name": "MM News",
+          "description": "MM News reported that the Central Ruet-e-Hilal Committee confirmed the Rajab-ul-Murajjab 1448 AH crescent sighting in Pakistan and announced Friday, December 11, 2026, as the first day of Rajab.",
+          "url": "https://mmnews.tv/rajab-moon-sighted-in-pakistan-shab-e-meraj-to-be-observed-on-january-5-2027/",
+          "published_at": "2026-12-10"
+        },
+        {
+          "source_name": "Daily Pakistan",
+          "description": "Daily Pakistan reported the Ruet-e-Hilal Committee's unanimous decision that 1 Rajab-ul-Murajjab 1448 AH would fall on Friday, December 11, 2026.",
+          "url": "https://en.dailypakistan.com.pk/10-Dec-2026/rajab-moon-sighted-shab-e-meraj-to-be-observed-on-january-5",
+          "published_at": "2026-12-10"
+        }
+      ],
+      "notes": "The Central Ruet-e-Hilal Committee confirmed that the Rajab-ul-Murajjab 1448 AH crescent was sighted in Pakistan; therefore 1 Rajab 1448 falls on Friday, December 11, 2026."
     },
     {
       "month": 8,
